@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport
+    xmlns="http://www.jasperreports.org/jasperreports"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.jasperreports.org/jasperreports 
+    http://www.jasperreports.org/xsd/jasperreport.xsd"
+    name="test-report"
+    pageWidth="595"
+    pageHeight="842"
+    columnWidth="555">
+
+    <title>
+        <band height="50">
+            <staticText>
+                <reportElement x="100" y="10" width="300" height="30"/>
+                <text><![CDATA[Jasper Report Test Successful]]></text>
+            </staticText>
+        </band>
+    </title>
+
+</jasperReport>
+</jasperReport>
