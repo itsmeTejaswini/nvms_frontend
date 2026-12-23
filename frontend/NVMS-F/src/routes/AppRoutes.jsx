@@ -15,6 +15,7 @@ import { useInactivityLogout } from "../common/components/useInactivityLogout";
 import AuthPage from "../modules/auth/pages/AuthPage";
 import Dashboard from "../modules/analytics-audit/pages/Dashboard";
 import UserList from "../modules/auth/pages/UserList";
+import CreateUser from "../modules/auth/pages/CreateUser";
 import VendorList from "../modules/resource-management/pages/VendorList";
 // import CreateVendorPage from "../modules/candidate-creation/pages/CreateVendorPage";
 import CreateVendorPage from "../modules/resource-management/pages/CreateVendorPage";
@@ -66,6 +67,7 @@ export default function AppRoutes() {
               }
             >
               <Route path="/users" element={<UserList />} />
+<Route path="/users/create" element={<CreateUser />} />
               {/* <Route path="/vendors" element={<VendorList />} /> */}
             </Route>
 
